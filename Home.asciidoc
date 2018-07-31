@@ -1,4 +1,4 @@
-Welcome to the jenkins wiki!
+Welcome to the https://github.com/Cristie/jenkins[jenkins] Wiki.
 
 Security Vulnerability Public Notice
 
