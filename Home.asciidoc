@@ -5,3 +5,5 @@ Security Vulnerability Public Notice
 There is a security vulnerability in one or more of jenkins dependencies.
 
 1. war/package.json in 3.0.3. Learn more, https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-8861[CVE-2015-8861].
+
+Copyright(c)Christine Sindelar. All Rights Reserved.
